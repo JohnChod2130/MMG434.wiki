@@ -95,7 +95,9 @@ Also open the GUI to look at your directories- Finder (Mac) and File Explorer (W
 
 Using the GUI, navigate to the "Download" directory and within it, make a new directory called "Galaxy". Move the zipped file into the Galaxy directory and then unzip the file. You should now have 10 files with the .tabular extension. 
 
-Right click on one of these files and click on "Get Info".
+Mac users can double click the file and unzip the files. Windows users, download an unzipping application or perform the following on mobaXterm (see below). 
+
+Right click on one of these files and click on "Get Info". For windows users, right click and then click on "Properties".
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2011.23.24%20PM.png]]
 
@@ -115,6 +117,14 @@ cd /Users/JohnChod2130/Downloads/Galaxy
 
 ```
 
+For windows users that still need to unzip the their files, perform the following commands 
+
+```
+gzip -d "name of tgz zipped file"
+
+tar xvf "name of tar file"
+```
+
 While in the Galaxy directory, type the following command
 
 ```
@@ -122,6 +132,8 @@ While in the Galaxy directory, type the following command
 nano Galaxy_script.sh
 
 ###check text editor for windows
+
+vim Galaxy_script.sh
 
 ```
 
@@ -137,8 +149,19 @@ for filename in *.tabular; do
         sed -i '' "/LAR_5SrRNA/d" ./$(printf "%s\n" "$filename")
         sed -i '' "/LAR_tRNA/d" ./$(printf "%s\n" "$filename")
 done
+Then, to exit and save, hit the following keys
 
+```
+control + X
+Y 
+```
 ###For windows users 
+
+###First type 
+i
+###This allows you to begin inserting text
+###Then copy and paste the code below, line by line.
+
 for filename in *.tabular; do
         printf "%s\n" "$filename"
         sed -i "/EBG0000/d" ./$(printf "%s\n" "$filename")
@@ -148,13 +171,11 @@ for filename in *.tabular; do
         sed -i "/LAR_tRNA/d" ./$(printf "%s\n" "$filename")
 done
 
-```
+###Then, to save and exit, press
+esc
+###And finally
+:x
 
-Then, to exit and save, hit the following keys
-
-```
-control + X
-Y 
 ```
 
 Now, copy and paste the following command: 
