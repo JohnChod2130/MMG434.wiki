@@ -25,6 +25,14 @@ Click on the htseq output and download the collection of files
 
 Do this for both the treatment and control files. These should be zipped files. 
 
+
+Before we proceed, we'll need to use terminal. 
+
+Mac users have a terminal app. This is located within Finder: Applications > Utilities > Terminal.app
+
+Windows users need to download a terminal program. I recommend MobaXterm: [[https://mobaxterm.mobatek.net/download.html]]
+
+
 Within your "Download" directory, make a new directory called "Galaxy". Move the two zipped files into the Galaxy directory and then unzip the files. You should now have 10 files with the .tabular extension. 
 
 While in the Galaxy directory, type the following command
