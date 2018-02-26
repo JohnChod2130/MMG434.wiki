@@ -65,7 +65,10 @@ You'll now be able to make sure the correct files are selected and review parame
 - Make sure the input dataset collection file is the collection of 10 files you just created. 
 - Make sure the reference genome has a .ga extension and the annotation genome has a .gtf extension
 
-Review parameters if you want and then Run Workflow. The status of the analysis can be viewed by looking under the history tab. 
+Review parameters if you want and then Run Workflow. 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.59.31%20PM.png]]
+
+The status of the analysis can be viewed by looking under the history tab. 
 
 
 
