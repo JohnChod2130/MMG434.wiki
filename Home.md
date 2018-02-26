@@ -45,15 +45,28 @@ Alright, almost ready to run! Let's save our workflow.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
 
-Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 10 fastq files. Click on the icon that looks like a checkmarked box. Select the 5 control files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
+Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 10 fastq files. Click on the icon that looks like a checkmarked box. Select the 10 files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.46.33%20PM.png]]
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.48.33%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.57.02%20PM.png]]
 
-Do the same for the treatment samples. 
+A new data file should appear in your history which is now a collection of all ten data files. 
 
-New data files should appear in your history for each collection of the control and treatment samples. 
+Return to your Workflow tab and let's begin analysis!!!
+
+Click on your workflow icon and click Run 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.52.25%20PM.png]]
+
+You'll now be able to make sure the correct files are selected and review parameters before running the analysis. 
+
+- If you want, you can write the output to a new history so that files don't pile up in one history. 
+- Make sure the input dataset collection file is the collection of 10 files you just created. 
+- Make sure the reference genome has a .ga extension and the annotation genome has a .gtf extension
+
+Review parameters if you want and then Run Workflow. The status of the analysis can be viewed by looking under the history tab. 
+
 
 
 
