@@ -28,7 +28,7 @@ Additionally, click on the symbol to the right of html_file under FastQC. This i
 
 Use the tools search bar to find the remaining tools and recapitulate the workflow as shown below. Make sure you also select the appropriate output files.
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.20.32%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.05.47%20PM.png]]
 
 Notice: 
 1. The two input files for Bowtie and HTSeq are files provided to you. These are "Input dataset" commands under "Inputs" in the toolbar. They were renamed under "Label" in the Details window on the right:
