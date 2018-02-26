@@ -18,6 +18,29 @@ On the left, you'll see a tool tab consisting of various commands and packages w
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%209.55.19%20PM.png]]
 
 
+Cool, let's input FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow. We now need to direct the flow of the worflow. Looking at the workflow canvas, on the right side of the Input dataset collection, you'll notice a "greater than" symbol. Click on it and drag it to the first tab on FastQC as such:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.05.33%20PM.png]]
+
+Additionally, click on the symbol to the right of html_file under FastQC. This is a command to create output files. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.13.52%20PM.png]]
+
+Use the tools search bar to find the remaining tools and recapitulate the workflow as shown below. Make sure you also select the appropriate output files.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.20.32%20PM.png]]
+
+Notice: 
+1. The two input files for Bowtie and HTSeq are files provided to you. These are "Input dataset" commands under "Inputs" in the toolbar. They were renamed under "Label" in the Details window on the right:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.26.46%20PM.png]]
+
+2. 
+
+
+
+
+
 Click on the htseq output and download the collection of files
 
 
