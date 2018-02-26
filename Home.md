@@ -41,7 +41,19 @@ Notice:
 
 Also, make sure the select Single-end for library type under details for Bowtie2. 
 
+Alright, almost ready to run! Let's save our workflow. 
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
+
+Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 10 fastq files. Click on the icon that looks like a checkmarked box. Select the 5 control files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.46.33%20PM.png]]
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.48.33%20PM.png]]
+
+Do the same for the treatment samples. 
+
+New data files should appear in your history for each collection of the control and treatment samples. 
 
 
 
