@@ -93,15 +93,21 @@ Before we proceed, we'll need to use terminal.
 
 Mac users have a terminal app. This is located within Finder: Applications > Utilities > Terminal.app
 
+Drag the Terminal app to your dock so it's easier to access. 
+
 Windows users need to download a terminal program. I recommend MobaXterm: [[https://mobaxterm.mobatek.net/download.html]]
+
+Download the "installer edition" for MobaXterm. Open MobaXterm and "Start local terminal" 
+
+You may be prompted to download the CygUtils plugin. Download it and then move the plugin into the same directory where your MobaXterm executable it located. 
 
 Open the terminal (Mac) or MobaXterm (Windows).
 
-Also open the GUI to look at your directories- Finder (Mac) and File Explorer (Windows).
+Also open the GUI to look at your directories (aka folders)- Finder (Mac) and File Explorer (Windows).
 
 Using the GUI, navigate to the "Download" directory and within it, make a new directory called "Galaxy". Move the zipped file into the Galaxy directory and then unzip the file. You should now have 10 files with the .tabular extension. 
 
-Mac users can double click the file and unzip the files. Windows users, download an unzipping application or perform the following on mobaXterm (see below). 
+Mac users can double click the file and unzip the files. Windows users, download an unzipping application ([[http://www.7-zip.org/]] or we can unzip using mobaXterm (see below). 
 
 Right click on one of these files and click on "Get Info". For windows users, right click and then click on "Properties".
 
@@ -111,7 +117,8 @@ When a new window opens, locate the complete path to the Galaxy directory (highl
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2011.25.43%20PM.png]]
 
-Now, switch to using terminal (Mac) or mobaXterm (Windows) 
+Now, switch back to using terminal (Mac) or mobaXterm (Windows) 
+
 You'll need to navigate to the Galaxy directory. This is where you'll need the copied path from before. Perform the following command in terminal
 
 ```
@@ -123,15 +130,49 @@ cd /Users/JohnChod2130/Downloads/Galaxy
 
 ```
 
-For windows users that still need to unzip the their files, perform the following commands 
+Make sure you are in the correct directory. Type 
+
+```
+ls
+```
+This lists all files/directories in your current directory. Also try 
+
+```
+pwd
+```
+This prints working directory. Make sure the path ends in the Galaxy directory. 
+ 
+
+For windows users: If you are in the Galaxy directory and moved your zipped file to this directory let's unzip the file. Perform the following commands 
 
 ```
 gzip -d "name of tgz zipped file"
 
+###For example, let's say your file was names htseq_output.tgz
+
+gzip -d htseq_output.tgz
+
+###Output should be htseq_output.tar
+
 tar xvf "name of tar file"
+
+###For example, using output example above
+
+tar xvf htseq_output.tar
+
+```
+This has now created a new directory within the Galaxy directory. Navigate into that directory as such: 
+
+```
+cd "name_of_directory"
+
+###Using the example above
+
+cd htseq_output
+
 ```
 
-While in the Galaxy directory, type the following command
+Within this new directory within the Galaxy directory, type the following command
 
 ```
 ### mac users
@@ -156,7 +197,7 @@ for filename in *.tabular; do
         sed -i '' "/LAR_tRNA/d" ./$(printf "%s\n" "$filename")
 done
 ```
-Then, to exit and save, hit the following keys
+Then, to exit and save, hit the following keys in sequence
 ```
 control + X
 Y 
@@ -166,9 +207,16 @@ Y
 ###For windows users 
 
 ###First type 
+:set paste
+
+###Hit "enter". This allows you to copy and paste from other sources with auto-indentation
+
+###Now type
 i
+
 ###This allows you to begin inserting text
-###Then copy and paste the code below, line by line.
+
+###Then copy and paste the code below
 
 for filename in *.tabular; do
         printf "%s\n" "$filename"
@@ -197,3 +245,4 @@ Finally, let's run the script
 ```
 ./Galaxy_script.sh
 ```
+
