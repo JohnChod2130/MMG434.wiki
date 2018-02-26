@@ -41,6 +41,12 @@ Notice:
 
 Also, make sure the select Single-end for library type under details for Bowtie2. 
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.03%20PM.png]]
+
+And select, "Use a genome from the history and build index", so that you can input your own reference genome:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.17%20PM.png]]
+
 Alright, almost ready to run! Let's save our workflow. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
