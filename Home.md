@@ -149,11 +149,13 @@ for filename in *.tabular; do
         sed -i '' "/LAR_5SrRNA/d" ./$(printf "%s\n" "$filename")
         sed -i '' "/LAR_tRNA/d" ./$(printf "%s\n" "$filename")
 done
+```
 Then, to exit and save, hit the following keys
-
 ```
 control + X
 Y 
+```
+
 ```
 ###For windows users 
 
