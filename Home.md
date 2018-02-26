@@ -21,7 +21,7 @@ On the left, you'll see a tool tab consisting of various commands and packages w
 Click on the htseq output and download the collection of files
 
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Screen%20Shot%202018-02-25%20at%208.04.12%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%208.04.12%20PM.png]]
 
 Do this for both the treatment and control files. These should be zipped files. 
 
