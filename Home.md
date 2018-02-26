@@ -246,3 +246,8 @@ Finally, let's run the script
 ./Galaxy_script.sh
 ```
 
+What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. We could have went through the laborious task of manually opening each file and removing the sequences, but what if you had 100 files to compare? You can see why automation makes sense. 
+
+Now, we need to upload these files back to Galaxy. 
+
+
