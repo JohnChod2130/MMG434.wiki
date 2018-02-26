@@ -35,7 +35,13 @@ Notice:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.26.46%20PM.png]]
 
-2. 
+2. Your default Bowtie2 may not have the option for "mapping_stats" output. If that's the case, click on the Bowtie2 program and select the latest version under Details. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.31.46%20PM.png]]
+
+Also, make sure the select Single-end for library type under details for Bowtie2. 
+
+
 
 
 
