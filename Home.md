@@ -1,5 +1,23 @@
 Welcome to the MMG434 wiki!
 
+Let's start making a workflow to analyze our RNASeq data!
+
+Click on the Workflow tab and add a new workflow. Name it and save it. You'll be directed to a workflow canvas. 
+
+Recall, the steps we'll take for this first part of RNASeq analysis include: 
+FastQc
+Trimmomatic 
+FastQc
+Bowtie
+HTseq
+
+Let's begin to add to the workflow canvas. 
+
+On the left, you'll see a tool tab consisting of various commands and packages we can add to the workflow. First step is to input the data. Click on the "Inputs" link and click on the "Input dataset collection". You'll notice this has now been added to your workflow canvas. 
+
+
+
+
 Click on the htseq output and download the collection of files
 
 
@@ -62,4 +80,3 @@ Finally, let's run the script
 ```
 ./Galaxy_script.sh
 ```
-
