@@ -80,7 +80,7 @@ Click on the htseq output and download the collection of files
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%208.04.12%20PM.png]]
 
-Do this for both the treatment and control files. These should be zipped files. 
+This should be a zipped file. 
 
 
 Before we proceed, we'll need to use terminal. 
@@ -89,10 +89,31 @@ Mac users have a terminal app. This is located within Finder: Applications > Uti
 
 Windows users need to download a terminal program. I recommend MobaXterm: [[https://mobaxterm.mobatek.net/download.html]]
 
-Open the terminal or MobaXterm.
+Open the terminal (Mac) or MobaXterm (Windows).
 
+Also open the GUI to look at your directories- Finder (Mac) and File Explorer (Windows).
 
-Within your "Download" directory, make a new directory called "Galaxy". Move the two zipped files into the Galaxy directory and then unzip the files. You should now have 10 files with the .tabular extension. 
+Using the GUI, navigate to the "Download" directory and within it, make a new directory called "Galaxy". Move the zipped file into the Galaxy directory and then unzip the file. You should now have 10 files with the .tabular extension. 
+
+Right click on one of these files and click on "Get Info".
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2011.23.24%20PM.png]]
+
+When a new window opens, locate the complete path to the Galaxy directory (highlighted in blue). Copy this complete path. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2011.25.43%20PM.png]]
+
+Now, switch to using terminal (Mac) or mobaXterm (Windows) 
+You'll need to navigate to the Galaxy directory. This is where you'll need the copied path from before. Perform the following command in terminal
+
+```
+cd /path/to/the/Galaxy/directory
+
+#using my path
+
+cd /Users/JohnChod2130/Downloads/Galaxy
+
+```
 
 While in the Galaxy directory, type the following command
 
