@@ -15,7 +15,7 @@ Let's begin to add to the workflow canvas.
 
 On the left, you'll see a tool tab consisting of various commands and packages we can add to the workflow. First step is to input the data. Click on the "Inputs" link and click on the "Input dataset collection". You'll notice this has now been added to your workflow canvas. 
 
-
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%209.55.19%20PM.png]]
 
 
 Click on the htseq output and download the collection of files
