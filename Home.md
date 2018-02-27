@@ -250,4 +250,46 @@ What is this script doing? This script goes through each file and removes 16s, 2
 
 Now, we need to upload these files back to Galaxy. 
 
+Return to the Galaxy interface and in the History tab, click on History options > Create new
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.30.09%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.53.40%20PM.png]]
+
+A new screen will pop up and "Choose local file"
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.54.50%20PM.png]]
+
+Navigate to the directory containing your .tabular files and select all ten. Make sure all ten files have been selected and then hit start. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.56.02%20PM.png]]
+
+You can now close that screen and look at the new history tab. When all files have been uploaded successfully, they will be  green.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.57.08%20PM.png]]
+
+As we did before, we need to make two data set collections- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating data set collections). 
+
+For this particular experiment
+Controls
+1) 4_GCCAAT_L008_R1_001.fastq.tabular
+2) 6_CTTGTA_L008_R1_001.fastq.tabular
+3) 1_CGATGT_L008_R1_001.fastq.tabular
+4) 11_GTCCGC_L008_R1_001.fastq.tabular
+5) 15_ACTTGA_L008_R1_001.fastq.tabular
+
+Treatments
+1) 9_ATGTCA_L008_R1_001.fastq.tabular
+2) 2_TGACCA_L008_R1_001.fastq.tabular
+3) 5_CAGATC_L008_R1_001.fastq.tabular
+4) 7_AGTCAA_L008_R1_001.fastq.tabular
+5) 13_ATCAGG_L008_R1_001.fastq.tabular
+
+Go back to workflows and create a new workflow. Name it DESeq_on_HTseq_output. 
+
+For this workflow, add two input dataset collections and DESeq2
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.18.21%20PM.png]]
+
+
+
+[[
