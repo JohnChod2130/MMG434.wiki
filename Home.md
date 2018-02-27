@@ -290,6 +290,12 @@ For this workflow, add two input dataset collections and DESeq2
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.18.21%20PM.png]]
 
+Make sure factor 1 is the treatment and factor 2 is the control. The first factor is considered the primary factor that affect gene expression. 
 
+Save the workflow and let's run it. 
 
-[[
+Return to your workflows and run the new workflow you just made. 
+
+Make sure Input 1 is the treatment and Input 2 is the control
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.50.46%20PM.png]]
