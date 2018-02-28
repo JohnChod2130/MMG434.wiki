@@ -140,10 +140,20 @@ cd /Users/JohnChod2130/Downloads/Galaxy
 ```
 ###Windows users
 
-This 
+This initially won't work: For example, after trying: 
 
+```
+cd C:\Users\JohnChod2130\Downloads\Galaxy
+``` 
+You'll receive an error: No such file or directory 
+Scroll up one time to show the command, again. Now, change all the backward slashes to forward slashes and hit enter.
 
-Make sure you are in the correct directory. Type 
+```
+cd C:/Users/JohnChod2130/Downloads/Galaxy
+```
+This should work. 
+
+To make sure you are in the correct directory. Type 
 
 ```
 ls
