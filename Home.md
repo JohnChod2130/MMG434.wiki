@@ -5,7 +5,7 @@ Let's start making a workflow to analyze our RNASeq data!
 Click on the Workflow tab and add a new workflow. Name it and save it. You'll be directed to a workflow canvas. 
 
 Recall, the steps we'll take for this first part of RNASeq analysis include: 
-FastQc
+### ### ### ### ### FastQc
 Trimmomatic 
 FastQc
 Bowtie
