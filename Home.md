@@ -1,4 +1,4 @@
-####Welcome to the MMG434 wiki!
+##Welcome to the MMG434 wiki!
 
 Let's start making a workflow to analyze our RNASeq data!
 
