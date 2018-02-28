@@ -427,5 +427,15 @@ We can download this file if we click on the history item:
 
 Open this file with a text editor, copy the table and then paste into excel. 
 
+Scroll to the top and choose the "Code tab" 
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.19%20PM.png]]
+
+And now choose the following directory: 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.41%20PM.png]]
+
+Download the file. 
+
+Now, you can sort your DESeq2 outfile file by p-value. Match the locus_tag for the lowest p-values with the annotation file to look at the products of some of these genes. 
 
