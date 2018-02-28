@@ -115,7 +115,7 @@ Right click on one of these files and click on "Get Info".
 
 When a new window opens, locate the complete path to the htseq directory (highlighted in blue). Copy this complete path. 
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.16.46%20PM.png]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.16.46%20PM.png]]
 
 Now, switch back to using terminal. 
 
