@@ -91,7 +91,7 @@ This should be a zipped file.
 
 Before we proceed, we'll need to use terminal.
 
-**If you are a Mac User, follow from here:  **
+**If you are a Mac User, follow from here:**
 
 Mac users have a terminal app. This is located within Finder: Applications > Utilities > Terminal.app
 
