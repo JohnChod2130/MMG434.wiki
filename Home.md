@@ -103,6 +103,15 @@ You may be prompted to download the CygUtils plugin. Download it and then move t
 
 Open the terminal (Mac) or MobaXterm (Windows).
 
+###Windows users only 
+
+Type on the command line: 
+
+```
+###Note that these need to be backwards slashes
+cd C:\\
+```
+
 Also open the GUI to look at your directories (aka folders)- Finder (Mac) and File Explorer (Windows).
 
 Using the GUI, navigate to the "Download" directory and within it, make a new directory called "Galaxy". Move the zipped file into the Galaxy directory and then unzip the file. You should now have 10 files with the .tabular extension. 
@@ -129,6 +138,10 @@ cd /path/to/the/Galaxy/directory
 cd /Users/JohnChod2130/Downloads/Galaxy
 
 ```
+###Windows users
+
+This 
+
 
 Make sure you are in the correct directory. Type 
 
