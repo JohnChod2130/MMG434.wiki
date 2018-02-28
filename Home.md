@@ -393,7 +393,7 @@ For this workflow, add two input dataset collections and DESeq2
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.18.21%20PM.png]]
 
-Make sure factor 1 is the treatment and factor 2 is the control. The first factor is considered the primary factor that affect gene expression.
+Make sure factor 1 is the treatment and factor 2 is the control. The first factor is considered the primary factor that affect gene expression (fold changes will reflect up and down regulation in the factor 1 with respect to factor 2). 
 
 Under Details for DESeq2 on the right side, you need to fill in the following information (Factor Name, Factor 1 label , and Factor 2 label): 
 
@@ -406,4 +406,26 @@ Return to your workflows and run the new workflow you just made.
 Make sure Input 1 is the treatment and Input 2 is the control
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.50.46%20PM.png]]
+
+Once completed, we can look at the output. You should see two output files.
+
+Click on visualize data (eye icon) on one of the outputs. You should see plots of the data. The first plot is a PCA plot:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.48.37%20PM.png]]
+
+Samples closer together are more similar in gene expression. We clearly see that that the treatment has resulted in a distinct transcription response.
+
+If you visualize the other output, you'll see a table of genes that include, most importantly, the log fold change and p-value.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.49.05%20PM.png]]
+
+Negative log fold changes mean down-regulation and positive log fold changes mean up-regulation with respect to the control. 
+
+We can download this file if we click on the history item:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.49.34%20PM.png]]
+
+Open this file with a text editor, copy the table and then paste into excel. 
+
+
 
