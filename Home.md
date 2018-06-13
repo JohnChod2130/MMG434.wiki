@@ -39,8 +39,8 @@ After clicking the link, click on "Import history" to make a copy of the dataset
 This should now become your default history aka the datafiles that will be used to run a workflow. 
 
 You should see the following files in this history: 
-1) .fa file
-2) .gtf file
+1) .fa file - complete genome sequence for reference organism
+2) .gtf file - gene annotation file.
 3) 10 fastqc files
 
 The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
