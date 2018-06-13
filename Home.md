@@ -39,9 +39,9 @@ After clicking the link, click on "Import history" to make a copy of the dataset
 This should now become your default history aka the datafiles that will be used to run a workflow. 
 
 You should see the following files in this history: 
-1) 10 fastqc files
+1) .fa file
 2) .gtf file
-3) .fa file
+3) 10 fastqc files
 
 The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
@@ -64,8 +64,11 @@ The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 i
 
 The following steps include: 
 
-1) Prepare workflow up to counting reads
-2) 
+1) Prepare workflow up to counting reads. 
+2) Run workflow. 
+3) Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.
+4) Prepare workflow for differential gene expression analysis.
+5) Run workflow and analyze output. 
 
 
 Let's start making a workflow to analyze our RNASeq data!
