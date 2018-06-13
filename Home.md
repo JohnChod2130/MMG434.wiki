@@ -46,17 +46,17 @@ You should see the following files in this history:
 The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
 | File Name (..._L005_R1_001.fastq.gz) | pH Condition | Test(T)/Control(C) |
-| --------- |:------------:|:------------------:|
+|:---------:|:------------:|:------------------:|
 |   1B_S8   |3.0           |T                   |
-|           |3.0           |T                   |
-|           |3.0           |T                   |
-|           |3.0           |T                   |
-|           |3.0           |T                   |
-|           |6.2           |C                   |
-|           |6.2           |C                   |
-|           |6.2           |C                   |
-|           |6.2           |C                   |
-|           |6.2           |C                   |
+|   2B_S20  |3.0           |T                   |
+|   3B_S9   |3.0           |T                   |
+|   4B_S21  |3.0           |T                   |
+|   5B_S10  |3.0           |T                   |
+|   1A_S5   |6.2           |C                   |
+|   2A_S17  |6.2           |C                   |
+|   3A_S6   |6.2           |C                   |
+|   4A_S18  |6.2           |C                   |
+|   5A_S7   |6.2           |C                   |
 
 **Now, let's start the analysis.**
 
