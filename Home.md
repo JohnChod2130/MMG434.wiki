@@ -1,5 +1,14 @@
 Welcome to the MMG434 wiki!
 
+Learning objectives:
+
+***
+1) Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting reads > differential expression.
+2) Interpret data through gene analysis- e.g. PCA & Heatmap
+3) Interpret data through gene seat enrichment analysis (GSEA) 
+
+The dataset
+
 Let's start making a workflow to analyze our RNASeq data!
 
 Click on the Workflow tab and add a new workflow. Name it and save it. You'll be directed to a workflow canvas. 
@@ -438,4 +447,3 @@ And now choose the following directory:
 Download the file. 
 
 Now, you can sort your DESeq2 outfile file by p-value. Match the locus_tag for the lowest p-values with the annotation file to look at the products of some of these genes. 
-
