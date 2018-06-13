@@ -24,6 +24,17 @@ Access the galaxy platform and register [here](https://usegalaxy.org)
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2010.22.04%20AM.png]]
 
 
+Projects in Galaxy are saved in the "History" section on the right side of the Galaxy interface. You can organize one history for one project or, you create multiple histories for one project by outputting files from the workflow to new histories. I recommend the latter so that sharing the raw files is much easier between users if they intend to perform a different analysis with the files. 
+
+To share a history with other users, click on the options/settings icon under the History tab and go to Share or Publish. This will provide you with a link to share your dataset with other users. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.00.48%20AM.png]]
+  
+Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw data**) 
+
+
+
+
 
 Let's start making a workflow to analyze our RNASeq data!
 
