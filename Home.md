@@ -1,23 +1,25 @@
 Welcome to the MMG434 wiki!
 
-Learning objectives:
+**Learning objectives:**
 
 ***
 1) Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting reads > differential expression.
 2) Interpret data through gene analysis- e.g. PCA & Heatmap
 3) Interpret data through gene set enrichment analysis (GSEA) 
 
-The dataset:
+
+**The dataset:**
 ***
 
 _Lactobacillus reuteri_ JCM 1112 is considered to a natural inhabitant of the human gut the confers health benefits its host (Morita H. _et al_. 2008. Comparative genome analysis of Lactobacillus renteri and Lactobacillus fermentum reveal a genomic Island for reuterin and cobalamin production. DNA Res). Recent studies reveal a trend between a reduced abundance of endogenous _L. reuteri_ and inflammatory  disease (Mu Q. _et al._ 2018. Role of Lactobacillus reuteri in human health and diseases. Front Microbiol 9:1–17). Thus, probiotic supplements are a promising way to re-inhabit the the gut with _L. reuteri_. But, the efficacy of any orally supplemented probiotic depends on the ability to survive transient environmental conditions before reaching its site of colonization. Undergraduate students at a Michigan State microbiology lab exposed _L. reuteri_ JCM 1112 to pH 3.0 (stomach pH) and pH 6.2 (~pH at site of colonization in the proximal digestive tract). RNA was extracted and sequenced to perform differential gene expression analysis to understand how _L. reuteri_ JCM 1112 alters its gene expression to survive at low pH. 
 
-The analysis platform: Galaxy 
+
+**The analysis platform: Galaxy**
 ***
 
 We will use the galaxy platform to organize the workflow and analyze the data. 
 
-Access the galaxy platform and register (here)[https://usegalaxy.org]
+Access the galaxy platform and register [here](https://usegalaxy.org)
 
 
 
