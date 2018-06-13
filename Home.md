@@ -32,8 +32,40 @@ To share a history with other users, click on the options/settings icon under th
   
 Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw data**) 
 
+After clicking the link, click on "Import history" to make a copy of the dataset to your history. 
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.16.22%20AM.png]]
 
+This should now become your default history aka the datafiles that will be used to run a workflow. 
+
+You should see the following files in this history: 
+1) 10 fastqc files
+2) .gtf file
+3) .fa file
+
+The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
+
+| File Name | pH Condition | Control(C)/Test(T) |
+| --------- |:------------:|:------------------:|
+|           |3.0           |C                   |
+|           |3.0           |C                   |
+|           |3.0           |C                   |
+|           |3.0           |C                   |
+|           |3.0           |C                   |
+|           |6.2           |T                   |
+|           |6.2           |T                   |
+|           |6.2           |T                   |
+|           |6.2           |T                   |
+|           |6.2           |T                   |
+
+**Now, let's start the analysis.**
+
+***
+
+The following steps include: 
+
+1) Prepare workflow up to counting reads
+2) 
 
 
 Let's start making a workflow to analyze our RNASeq data!
