@@ -21,7 +21,7 @@ We will use the galaxy platform to organize the workflow and analyze the data.
 
 Access the galaxy platform and register [here](https://usegalaxy.org)
 
-
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2010.22.04%20AM.png]]
 
 
 
