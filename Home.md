@@ -43,17 +43,40 @@ You should see the following files in this history:
 2) .gtf file - gene annotation file.
 3) 10 fastqc files
 
-I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism. 
+**You do not need to perform the following steps for obtaining the .fa and .gtf files. These files have been provided for you**
+Regardless, I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism. 
 
 Go to the NCBI database and search the "Assembly" database for your organism of interest.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/NCBI.png]]
 
-Notice how the RefSeq and GenBank assemblies for this organism identical. In this case, the     
+You can obtain these files from GenBank, RefSeq, [USCS](https://genome.ucsc.edu), [Ensembl Bacteria](http://bacteria.ensembl.org/index.html), and others. I recommend obtaining the .fa and .gff files from the same source because there may be slight differences in formatting/naming between different databases. 
 
+We'll go ahead and grab the required files from GenBank because they contain the locus tag names of interest (e.g. LAR_0001 for GenBank vs. LAR_RS00005 for RefSeq). You'll be prompted to sign in to the FTP server. Choose to continue as a guest to bypass this. Download the following files:
 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/GenBankFiles.png]]
 
-The 10 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
+Now, we need to upload these files to your Galaxy workspace. Remember, files will be uploaded to your current history. Return the galaxy website and upload your files:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_upload.png]]
+
+Find your files of interest on your local disk:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Upload.png]]
+
+To proceed, you would need to make sure that you have uploaded all your files of interest (see 1-3, above). Once uploaded, we need to finish preparing the gff file. The gff file needs to be converted to a gtf file. Under tools, search for "gffread": 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-15%20at%2012.24.47%20PM.png]]
+
+Click on the tool and adjust the parameters so that the the Input is the .gff file and the Feature File Output is GTF:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/GTFconversion.png]]
+
+All other parameters can remain as default. Scroll to the bottom and click on execute:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/GTF-conversion.png]]
+
+The 6 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
 | File Name (..._L005_R1_001.fastq.gz) | pH Condition | Test(T)/Control(C) |
 |:---------:|:------------:|:------------------:|
