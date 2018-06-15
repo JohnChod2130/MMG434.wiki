@@ -5,8 +5,11 @@ Welcome to the MMG434 wiki!
 ***
 1) Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting reads > differential expression.
 2) Interpret data through gene analysis- e.g. PCA & Heatmap
-3) Interpret data through gene set enrichment analysis (GSEA) 
+3) Interpret data through gene set enrichment analysis (GSEA)  - REMOVE?
 
+What this tutorial will teach you: Referenced-based bacterial RNASeq
+
+What this tutorial will not teach you: Referenced-based eukaryotic RNASeq, De-novo transcriptome assembly
 
 **The dataset:**
 ***
@@ -41,10 +44,9 @@ This should now become your default history aka the datafiles that will be used 
 You should see the following files in this history: 
 1) .fa file - complete genome sequence for reference organism
 2) .gtf file - gene annotation file.
-3) 10 fastqc files
+3) 6 fastqc files
 
-**You do not need to perform the following steps for obtaining the .fa and .gtf files. These files have been provided for you**
-Regardless, I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism. 
+**You do not need to perform the following steps for obtaining the .fa and .gtf files. These files have been provided for you. Regardless, I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism.** 
 
 Go to the NCBI database and search the "Assembly" database for your organism of interest.
 
@@ -64,7 +66,7 @@ Find your files of interest on your local disk:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Upload.png]]
 
-To proceed, you would need to make sure that you have uploaded all your files of interest (see 1-3, above). Once uploaded, we need to finish preparing the gff file. The gff file needs to be converted to a gtf file. Under tools, search for "gffread": 
+To proceed, you would need to make sure that you have uploaded all your files of interest (fastq, fa, gff/gtf). Once uploaded, we need to finish preparing the gff file. The gff file needs to be converted to a gtf file. Under tools, search for "gffread": 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-15%20at%2012.24.47%20PM.png]]
 
@@ -75,6 +77,12 @@ Click on the tool and adjust the parameters so that the the Input is the .gff fi
 All other parameters can remain as default. Scroll to the bottom and click on execute:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/GTF-conversion.png]]
+
+Confirm that the process completed successfully. In your history you should see a new gtf file and, this should be green. When green, it means that the process has completed and can be used for downstream analysis. If red, there was an error during execution. Click on the file and read the error report for guidance on troubleshooting the issue. 
+
+[[
+
+**End of file prep tutorial. Continue with analysis** 
 
 The 6 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
@@ -100,6 +108,7 @@ The following steps include:
 4) Prepare workflow for differential gene expression analysis.
 5) Run workflow and analyze output. 
 
+**Step 1: Prepare workflow up to counting reads.**
 
 Let's start making a workflow to analyze our RNASeq data!
 
