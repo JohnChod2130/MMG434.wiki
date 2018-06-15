@@ -11,7 +11,7 @@ Welcome to the MMG434 wiki!
 **The dataset:**
 ***
 
-_Lactobacillus reuteri_ JCM 1112 is considered to a natural inhabitant of the human gut the confers health benefits its host (Morita H. _et al_. 2008. Comparative genome analysis of Lactobacillus renteri and Lactobacillus fermentum reveal a genomic Island for reuterin and cobalamin production. DNA Res). Recent studies reveal a trend between a reduced abundance of endogenous _L. reuteri_ and inflammatory  disease (Mu Q. _et al._ 2018. Role of Lactobacillus reuteri in human health and diseases. Front Microbiol 9:1–17). Thus, probiotic supplements are a promising way to re-inhabit the the gut with _L. reuteri_. But, the efficacy of any orally supplemented probiotic depends on the ability to survive transient environmental conditions before reaching its site of colonization. Undergraduate students at a Michigan State microbiology lab exposed _L. reuteri_ JCM 1112 to pH 3.0 (stomach pH) and pH 6.2 (~pH at site of colonization in the proximal digestive tract). RNA was extracted and sequenced to perform differential gene expression analysis to understand how _L. reuteri_ JCM 1112 alters its gene expression to survive at low pH. 
+_Lactobacillus reuteri_ JCM 1112 is considered to be a natural inhabitant of the human gut that confers health benefits to its host (Morita H. _et al_. 2008. Comparative genome analysis of Lactobacillus renteri and Lactobacillus fermentum reveal a genomic Island for reuterin and cobalamin production. DNA Res). Recent studies reveal a trend between a reduced abundance of endogenous _L. reuteri_ and inflammatory  disease (Mu Q. _et al._ 2018. Role of Lactobacillus reuteri in human health and diseases. Front Microbiol 9:1–17). Thus, probiotic supplements are a promising way to re-inhabit the the gut with _L. reuteri_. But, the efficacy of any orally supplemented probiotic depends on the ability to survive transient environmental conditions before reaching its site of colonization. Undergraduate students at a Michigan State microbiology lab exposed _L. reuteri_ JCM 1112 to pH 3.0 (stomach pH) and pH 6.2 (~pH at site of colonization in the proximal digestive tract). RNA was extracted and sequenced to perform differential gene expression analysis to understand how _L. reuteri_ JCM 1112 alters its gene expression to survive at low pH. 
 
 
 **The analysis platform: Galaxy**
@@ -43,20 +43,27 @@ You should see the following files in this history:
 2) .gtf file - gene annotation file.
 3) 10 fastqc files
 
-The 10 fastqc files contain 5 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
+I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism. 
+
+Go to the NCBI database and search the "Assembly" database for your organism of interest.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/NCBI.png]]
+
+Notice how the RefSeq and GenBank assemblies for this organism identical. In this case, the     
+
+
+
+The 10 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
 | File Name (..._L005_R1_001.fastq.gz) | pH Condition | Test(T)/Control(C) |
 |:---------:|:------------:|:------------------:|
-|   1B_S8   |3.0           |T                   |
 |   2B_S20  |3.0           |T                   |
 |   3B_S9   |3.0           |T                   |
 |   4B_S21  |3.0           |T                   |
-|   5B_S10  |3.0           |T                   |
-|   1A_S5   |6.2           |C                   |
 |   2A_S17  |6.2           |C                   |
 |   3A_S6   |6.2           |C                   |
 |   4A_S18  |6.2           |C                   |
-|   5A_S7   |6.2           |C                   |
+
 
 **Now, let's start the analysis.**
 
