@@ -80,7 +80,7 @@ All other parameters can remain as default. Scroll to the bottom and click on ex
 
 Confirm that the process completed successfully. In your history you should see a new gtf file and, this should be green. When green, it means that the process has completed and can be used for downstream analysis. If red, there was an error during execution. Click on the file and read the error report for guidance on troubleshooting the issue. 
 
-[[
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/gtfFile.png]]
 
 **End of file prep tutorial. Continue with analysis** 
 
