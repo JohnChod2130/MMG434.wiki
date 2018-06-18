@@ -150,6 +150,12 @@ Use the tools search bar to find the remaining tools and recapitulate the workfl
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.05.47%20PM.png]]
 
+Recall, the steps we'll take for this first part of RNASeq analysis include: 
+FastQc- Quality checking data RNASeq reads 
+Trimmomatic- removing low quality sequences
+Bowtie- mapping reads to a reference genome
+HTseq- counting reads throughout the genome for each sample
+
 Notice: 
 1. The two input files for Bowtie and HTSeq are files provided to you. These is the "Input dataset" command (not "Input dataset collection") under "Inputs" in the toolbar. They were renamed under "Label" in the Details window on the right:
 
@@ -159,27 +165,24 @@ Notice:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.31.46%20PM.png]]
 
-Also, make sure the select Single-end for library type under details for Bowtie2. 
+In addition, change the following parameters under the details section for Bowtie2
+
+1. make sure the select Single-end for library type under details for Bowtie2. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.03%20PM.png]]
 
-And select, "Use a genome from the history and build index", so that you can input your own reference genome:
+2. Select "Use a genome from the history and build index" so that you can input your own reference genome:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.17%20PM.png]]
 
-Alright, almost ready to run! Let's save our workflow. 
+
+**Step 2: Run workflow.**
+
+Almost ready to run! Let's save our workflow. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
 
-
-Recall, the steps we'll take for this first part of RNASeq analysis include: 
-FastQc- 
-Trimmomatic 
-FastQc
-Bowtie
-HTseq
-
-Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 10 fastq files. Click on the icon that looks like a checkmarked box. Select the 10 files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
+Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 6 fastq files. Click on the icon that looks like a checkmarked box. Select the 6 files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.46.33%20PM.png]]
 
@@ -187,7 +190,7 @@ Return to the Workflow tab. Before we start, we need to create a collection of i
 
 A new data file should appear in your history which is now a collection of all ten data files. 
 
-Return to your Workflow tab and let's begin analysis!!!
+Return to your Workflow tab and let's begin analysis!
 
 Click on your workflow icon and click Run 
 
@@ -196,8 +199,8 @@ Click on your workflow icon and click Run
 You'll now be able to make sure the correct files are selected and review parameters before running the analysis. 
 
 - If you want, you can write the output to a new history so that files don't pile up in one history. 
-- Make sure the input dataset collection file is the collection of 10 files you just created. 
-- Make sure the reference genome has a .ga extension and the annotation genome has a .gtf extension
+- Make sure the input dataset collection file is the collection of 6 files you just created. 
+- Make sure the reference genome has a .fa/.fna extension and the annotation genome has a .gtf extension
 
 Review parameters if you want and then Run Workflow. 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.59.31%20PM.png]]
@@ -206,7 +209,7 @@ The status of the analysis can be viewed by looking under the history tab.
 
 
 
-
+** Step 3: Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.**
 
 
 Click on the htseq output and download the collection of files
