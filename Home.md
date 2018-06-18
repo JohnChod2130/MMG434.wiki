@@ -132,6 +132,20 @@ Additionally, click on the symbol to the right of html_file under FastQC. This i
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.13.52%20PM.png]]
 
+Click on the the FastQC tool and notice how a details page appears on the right side. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_details.png]]
+
+The details window allows you to perform operations such as switching versions of the tool and adjusting parameters. 
+
+In addition, the details window provides information on the tool and relevant citations: 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-18%20at%209.58.27%20AM.png]]
+
+If you ever wanted to create a workflow using command line, most of these tools provide the the command line options within the details window, too. 
+
+Let's finish making the workflow. 
+
 Use the tools search bar to find the remaining tools and recapitulate the workflow as shown below. Make sure you also select the appropriate output files.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.05.47%20PM.png]]
