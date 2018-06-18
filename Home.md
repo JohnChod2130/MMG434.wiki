@@ -114,14 +114,7 @@ Let's start making a workflow to analyze our RNASeq data!
 
 Click on the Workflow tab and add a new workflow. Name it and save it. You'll be directed to a workflow canvas. 
 
-[[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_tools.png]]
-
-Recall, the steps we'll take for this first part of RNASeq analysis include: 
-FastQc
-Trimmomatic 
-FastQc
-Bowtie
-HTseq
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_tools.png]]
 
 Let's begin to add to the workflow canvas. 
 
@@ -129,14 +122,11 @@ On the left, you'll see a tool tab consisting of various commands and packages w
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%209.55.19%20PM.png]]
 
-
 Cool, let's input FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow.
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_tools.png]]
-
-We now need to direct the flow of the workflow. Looking at the workflow canvas, on the right side of the Input dataset collection, you'll notice a "greater than" symbol. Click on it and drag it to the first tab on FastQC as such:
-
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.05.33%20PM.png]]
+
+We now need to direct the steps of the analysis. Looking at the workflow canvas, on the right side of the Input dataset collection, you'll notice a "greater than" symbol. Click on it and drag it to the first tab on FastQC as such:
 
 Additionally, click on the symbol to the right of html_file under FastQC. This is a command to create output files. 
 
@@ -166,6 +156,14 @@ And select, "Use a genome from the history and build index", so that you can inp
 Alright, almost ready to run! Let's save our workflow. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
+
+
+Recall, the steps we'll take for this first part of RNASeq analysis include: 
+FastQc- 
+Trimmomatic 
+FastQc
+Bowtie
+HTseq
 
 Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 10 fastq files. Click on the icon that looks like a checkmarked box. Select the 10 files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
 
