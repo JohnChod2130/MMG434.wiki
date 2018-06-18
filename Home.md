@@ -114,7 +114,7 @@ Let's start making a workflow to analyze our RNASeq data!
 
 Click on the Workflow tab and add a new workflow. Name it and save it. You'll be directed to a workflow canvas. 
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_workflow.png]]
+[[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Galaxy_tools.png]]
 
 Recall, the steps we'll take for this first part of RNASeq analysis include: 
 FastQc
