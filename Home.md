@@ -348,9 +348,7 @@ Right click on zipped file and click on "Properties".
 When a new window opens, locate the complete path to the Galaxy directory (highlighted in blue). Copy this complete path. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/WindowsPath.png]]
-
-###Note: This is the output for a Mac. Your Windows path should show C:\Users\JohnChod2130\Downloads\Galaxy. Copy this path, including the "C:" 
-
+ 
 Now, switch back to using MobaXterm.  
 
 You'll need to navigate to the new directory you created containing the HTSeq data set using terminal. This is where you'll need the copied path from above. Perform the following command in terminal
