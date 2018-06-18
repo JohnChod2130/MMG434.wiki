@@ -109,6 +109,12 @@ The following steps include:
 5) Run workflow and analyze output. 
 
 **Step 1: Prepare workflow up to counting reads.**
+# Step 1: Prepare workflow up to counting reads.
+## Step 1: Prepare workflow up to counting reads.
+### Step 1: Prepare workflow up to counting reads.
+#### Step 1: Prepare workflow up to counting reads.
+##### Step 1: Prepare workflow up to counting reads.
+###### Step 1: Prepare workflow up to counting reads.
 
 Let's start making a workflow to analyze our RNASeq data!
 
