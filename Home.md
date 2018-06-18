@@ -106,15 +106,9 @@ The following steps include:
 2) Run workflow. 
 3) Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.
 4) Prepare workflow for differential gene expression analysis.
-5) Run workflow and analyze output. 
+5) Run differential gene expression analysis and analyze output. 
 
-**Step 1: Prepare workflow up to counting reads.**
 # Step 1: Prepare workflow up to counting reads.
-## Step 1: Prepare workflow up to counting reads.
-### Step 1: Prepare workflow up to counting reads.
-#### Step 1: Prepare workflow up to counting reads.
-##### Step 1: Prepare workflow up to counting reads.
-###### Step 1: Prepare workflow up to counting reads.
 
 Let's start making a workflow to analyze our RNASeq data!
 
@@ -182,7 +176,7 @@ In addition, change the following parameters under the details section for Bowti
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.17%20PM.png]]
 
 
-**Step 2: Run workflow.**
+# Step 2: Run workflow. 
 
 Almost ready to run! Let's save our workflow. 
 
@@ -215,7 +209,7 @@ The status of the analysis can be viewed by looking under the history tab.
 
 
 
-** Step 3: Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.**
+# Step 3: Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.
 
 
 Click on the htseq output and download the collection of files
@@ -488,7 +482,7 @@ Finally, let's run the script
 **Both Mac and Windows users continue from here.**
 
 
-What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. We could have went through the laborious task of manually opening each file and removing the sequences, but what if you had 100 files to compare? You can see why automation makes sense. 
+What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. 
 
 Now, we need to upload these files back to Galaxy. 
 
@@ -508,6 +502,9 @@ Navigate to the directory containing your .tabular files and select all ten. Mak
 You can now close that screen and look at the new history tab. When all files have been uploaded successfully, they will be  green.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.57.08%20PM.png]]
+
+
+# Step 4. Prepare workflow for differential gene expression analysis.
 
 As we did before, we need to make two data set collections- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating data set collections). 
 
@@ -539,6 +536,8 @@ Under Details for DESeq2 on the right side, you need to fill in the following in
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2011.08.57%20PM.png]]
  
 Save the workflow and let's run it. 
+
+# Step 5. Run differential gene expression analysis and analyze output. 
 
 Return to your workflows and run the new workflow you just made. 
 
