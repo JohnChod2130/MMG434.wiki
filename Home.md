@@ -460,7 +460,7 @@ You should have returned to the terminal.
 Now, copy and paste the following command: 
 
 ```
-chmod 777 Galaxy_script.sh 
+chmod 755 Galaxy_script.sh 
 ```
 
 Put simply, this command provides you permission to run the .sh script you just made with the text editor. 
