@@ -39,7 +39,7 @@ Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw da
 
 After clicking the link, click on "Import history" to make a copy of the dataset to your history. 
 
-#Update this figure
+# Update this figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.16.22%20AM.png]]
 
@@ -204,22 +204,24 @@ Click on your workflow icon and click Run
 
 You'll now be able to make sure the correct files are selected and review parameters before running the analysis. 
 
-- If you want, you can write the output to a new history so that files don't pile up in one history. 
+- I suggest writing the output to a new history. This keeps each step organized and, allows you to share raw data with others without the additional output files from your analysis.   
 - Make sure the input dataset collection file is the collection of 6 files you just created. 
 - Make sure the reference genome has a .fa/.fna extension and the annotation genome has a .gtf extension
 
 Review parameters and then Run Workflow. 
+
+# Update figure so save to new history is Yes. 
+
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.59.31%20PM.png]]
 
 The status of the analysis can be viewed by looking under the history tab. 
-
-
 
 # Step 3: Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.
 
 
 Click on the htseq output and download the collection of files
 
+# Update figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%208.04.12%20PM.png]]
 
@@ -228,7 +230,7 @@ This should be a zipped file.
 
 Before we proceed, we'll need to use terminal.
 
-**If you are a Mac User, follow from here:**
+# If you are a Mac User, follow from here: If you a are a Windows user, scroll down to find the Windows-specific section.
 
 Mac users have a terminal app. This is located within Finder: Applications > Utilities > Terminal.app
 
@@ -325,7 +327,9 @@ Finally, let's run the script
 ./Galaxy_script.sh
 ```
 
-**If you are a Windows user, follow from here:**
+**End of Mac-specific section**
+
+# If you are a Windows user, follow from here 
 
 You need to download a terminal program. I recommend MobaXterm: [[https://mobaxterm.mobatek.net/download.html]]
 
@@ -480,12 +484,10 @@ Finally, let's run the script
 ./Galaxy_script.sh
 ```
 
+**End of Windows-specific section**
 
 
-
-
-
-**Both Mac and Windows users continue from here.**
+# Both Mac and Windows users continue from here. 
 
 
 What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. 
@@ -501,33 +503,33 @@ A new screen will pop up and "Choose local file"
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.54.50%20PM.png]]
 
-Navigate to the directory containing your .tabular files and select all ten. Make sure all ten files have been selected and then hit start. 
+Navigate to the directory containing your .tabular files and select all six. Make sure all six files have been selected and then hit start. 
+
+# Update this figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.56.02%20PM.png]]
 
 You can now close that screen and look at the new history tab. When all files have been uploaded successfully, they will be  green.
+
+# Update this figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.57.08%20PM.png]]
 
 
 # Step 4. Prepare workflow for differential gene expression analysis.
 
-As we did before, we need to make two data set collections- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating data set collections). 
+As we did before, we need to make two data set collections- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating a data set collections). 
 
-For this particular experiment
-Controls
-1) 4_GCCAAT_L008_R1_001.fastq.tabular
-2) 6_CTTGTA_L008_R1_001.fastq.tabular
-3) 1_CGATGT_L008_R1_001.fastq.tabular
-4) 11_GTCCGC_L008_R1_001.fastq.tabular
-5) 15_ACTTGA_L008_R1_001.fastq.tabular
+Recall the treatment/control files specified before:
 
-Treatments
-1) 9_ATGTCA_L008_R1_001.fastq.tabular
-2) 2_TGACCA_L008_R1_001.fastq.tabular
-3) 5_CAGATC_L008_R1_001.fastq.tabular
-4) 7_AGTCAA_L008_R1_001.fastq.tabular
-5) 13_ATCAGG_L008_R1_001.fastq.tabular
+| File Name (..._L005_R1_001.fastq.gz) | pH Condition | Test(T)/Control(C) |
+|:---------:|:------------:|:------------------:|
+|   2B_S20  |3.0           |T                   |
+|   3B_S9   |3.0           |T                   |
+|   4B_S21  |3.0           |T                   |
+|   2A_S17  |6.2           |C                   |
+|   3A_S6   |6.2           |C                   |
+|   4A_S18  |6.2           |C                   |
 
 Go back to workflows and create a new workflow. Name it DESeq_on_HTseq_output. 
 
@@ -538,6 +540,8 @@ For this workflow, add two input dataset collections and DESeq2
 Make sure factor 1 is the treatment and factor 2 is the control. The first factor is considered the primary factor that affect gene expression (fold changes will reflect up and down regulation in the factor 1 with respect to factor 2). 
 
 Under Details for DESeq2 on the right side, you need to fill in the following information (Factor Name, Factor 1 label , and Factor 2 label): 
+
+# Update figure for pH factor 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2011.08.57%20PM.png]]
  
@@ -551,15 +555,22 @@ Make sure Input 1 is the treatment and Input 2 is the control
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.50.46%20PM.png]]
 
+
+# Add additional figure showing final output/specific normalized gene expression table. 
+
 Once completed, we can look at the output. You should see two output files.
 
 Click on visualize data (eye icon) on one of the outputs. You should see plots of the data. The first plot is a PCA plot:
+
+# Update figure 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.48.37%20PM.png]]
 
 Samples closer together are more similar in gene expression. We clearly see that that the treatment has resulted in a distinct transcription response.
 
 If you visualize the other output, you'll see a table of genes that include, most importantly, the log fold change and p-value.
+
+# Update Figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.49.05%20PM.png]]
 
@@ -582,3 +593,5 @@ And now choose the following directory:
 Download the file. 
 
 Now, you can sort your DESeq2 outfile file by p-value. Match the locus_tag for the lowest p-values with the annotation file to look at the products of some of these genes. 
+
+# Add downstream routes using normalized gene expression table (GSEA, GO, KEGG) 
