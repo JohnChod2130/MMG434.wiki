@@ -305,7 +305,7 @@ You should have returned to the terminal.
 Now, copy and paste the following command: 
 
 ```
-chmod 777 Galaxy_script.sh 
+chmod 755 Galaxy_script.sh 
 ```
 
 Put simply, this command provides you permission to run the .sh script you just made with the text editor. 
@@ -324,7 +324,7 @@ Download the "installer edition" for MobaXterm. Open MobaXterm and "Start local 
 
 You may be prompted to download the CygUtils plugin. Download it and then move the plugin into the same directory where your MobaXterm executable it located. 
 
-Restart and open MobaXterm 
+Restart and open MobaXterm. Then, start local terminal.
 
 Type on the command line: 
 
@@ -333,40 +333,42 @@ Type on the command line:
 cd C:\\
 ```
 
-Also open the GUI (File Explorer) to look at your directories (aka folders). 
+Also open the GUI (File Explorer) to look at your directories. 
 
-Using the GUI, navigate to the "Downloads" directory and within it, make a new directory called "Galaxy". Move the zipped file into the Galaxy directory. 
+Using the GUI, navigate to the "Downloads" directory and within it, make a new directory called "Galaxy". Move the zipped HTSeq data set collection you downloaded from Galaxy into the new directory you just created. 
 
-If you want, download an unzipping application ([[http://www.7-zip.org/]] or we can unzip using MobaXterm (see below). 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Windows_fileExplorer.png]]
+
+If you want, download an unzipping application ([[http://www.7-zip.org/]] to unzip the file or, we can unzip using MobaXterm (see below). 
 
 Right click on zipped file and click on "Properties".
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2011.23.24%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Windows_properties.png]]
 
 When a new window opens, locate the complete path to the Galaxy directory (highlighted in blue). Copy this complete path. 
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.30.31%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/WindowsPath.png]]
 
 ###Note: This is the output for a Mac. Your Windows path should show C:\Users\JohnChod2130\Downloads\Galaxy. Copy this path, including the "C:" 
 
 Now, switch back to using MobaXterm.  
 
-You'll need to navigate to the Galaxy directory. This is where you'll need the copied path from above. Perform the following command in terminal
+You'll need to navigate to the new directory you created containing the HTSeq data set using terminal. This is where you'll need the copied path from above. Perform the following command in terminal
 
 ```
 cd /path/to/the/Galaxy/directory
 
 #using my path as an example
 
-cd C:\Users\JohnChod2130\Downloads\Galaxy
+cd C:\Users\EDAMAME\Downloads\Galaxy
 
 ```
 
-This initially won't work: For example, after trying: 
+This initially won't work. You'll receive an error: 
 
-You'll receive an error: No such file or directory 
+"No such file or directory"
 
-Scroll up one time to show the command, again. Now, change all the backward slashes to forward slashes and hit enter.
+Press the up arrow to reveal the previous command. Now, change all the backward slashes to forward slashes and hit enter.
 
 ```
 cd C:/Users/JohnChod2130/Downloads/Galaxy
@@ -392,17 +394,17 @@ Perform the following commands:
 ```
 gzip -d "name of tgz zipped file"
 
-###For example, let's say your file was names htseq_output.tgz
+###Using the example above:
 
-gzip -d htseq_output.tgz
+gzip -d 26_htseq-count on collection 17.tgz
 
-###Output should be htseq_output.tar. Now, perform the next command:
+###Output should be 26_htseq-count on collection 17.tar. Now, perform the next command:
 
 tar xvf "name of tar file"
 
-###For example, using output example above
+###For example, using output from the example above
 
-tar xvf htseq_output.tar
+tar xvf 26_htseq-count on collection 17.tar
 
 ```
 This has now created a new directory within the Galaxy directory. Navigate into that directory as such: 
@@ -412,11 +414,13 @@ cd "name_of_directory"
 
 ###Using the example above
 
-cd htseq_output
+cd 26_htseq-count on collection 17
 
 ```
 
-Within this new directory within the Galaxy directory, type the following command
+**Note: We're about to use the vim as a text editor. Feel free to use any text editor you prefer.**
+
+Once you have navigated to this new directory, type the following command:
 
 ```
 vim Galaxy_script.sh
