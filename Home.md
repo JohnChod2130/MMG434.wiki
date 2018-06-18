@@ -29,13 +29,17 @@ Access the galaxy platform and register [here](https://usegalaxy.org)
 
 Projects in Galaxy are saved in the "History" section on the right side of the Galaxy interface. You can organize one history for one project or, you create multiple histories for one project by outputting files from the workflow to new histories. I recommend the latter so that sharing the raw files is much easier between users if they intend to perform a different analysis with the files. 
 
-To share a history with other users, click on the options/settings icon under the History tab and go to Share or Publish. This will provide you with a link to share your dataset with other users. 
+To share a history with other users, click on the options/settings icon under the History tab and go to Share or Publish. This will provide you with a link to share your dataset with other users.
+
+# Update this figure 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.00.48%20AM.png]]
   
 Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw data**) 
 
 After clicking the link, click on "Import history" to make a copy of the dataset to your history. 
+
+#Update this figure
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.16.22%20AM.png]]
 
@@ -54,7 +58,7 @@ Go to the NCBI database and search the "Assembly" database for your organism of 
 
 You can obtain these files from GenBank, RefSeq, [USCS](https://genome.ucsc.edu), [Ensembl Bacteria](http://bacteria.ensembl.org/index.html), and others. I recommend obtaining the .fa and .gff files from the same source because there may be slight differences in formatting/naming between different databases. 
 
-We'll go ahead and grab the required files from GenBank because they contain the locus tag names of interest (e.g. LAR_0001 for GenBank vs. LAR_RS00005 for RefSeq). You'll be prompted to sign in to the FTP server. Choose to continue as a guest to bypass this. Download the following files:
+We'll go ahead and grab the required files from GenBank because they contain the locus tag names of interest (e.g. LAR_0001 for GenBank vs. LAR_RS00005 for RefSeq). You'll be prompted to sign in to the FTP server. Choose to continue as a guest. Download the following files:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/GenBankFiles.png]]
 
@@ -118,17 +122,17 @@ Click on the Workflow tab and add a new workflow. Name it and save it. You'll be
 
 Let's begin to add to the workflow canvas. 
 
-On the left, you'll see a tool tab consisting of various commands and packages we can add to the workflow. First step is to input the data. Click on the "Inputs" link and click on the "Input dataset collection". You'll notice this has now been added to your workflow canvas. 
+On the left, you'll see a tool tab consisting of various commands and packages we can add to the workflow. First step is to input the data. Click on the "Inputs" link and click on the **"Input dataset collection"**. You'll notice this has now been added to your workflow canvas. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%209.55.19%20PM.png]]
 
-Cool, let's input FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow.
+Cool, let's place FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.05.33%20PM.png]]
 
-We now need to direct the steps of the analysis. Looking at the workflow canvas, on the right side of the Input dataset collection, you'll notice a "greater than" symbol. Click on it and drag it to the first tab on FastQC. 
+We now need to direct the steps of the analysis. Locate the ">" symbol on the right side of Input dataset collection. Click on it and drag it to the first tab on FastQC ("Short read data from your current history"). 
 
-Additionally, click on the symbol to the right of html_file under FastQC. This is a command to create output files. 
+Additionally, click on the symbol to the right of html_file under FastQC. This is a command to create output files. **Only user-selected files will be provided as output**   
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.13.52%20PM.png]]
 
@@ -150,14 +154,14 @@ Use the tools search bar to find the remaining tools and recapitulate the workfl
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.05.47%20PM.png]]
 
-Recall, the steps we'll take for this first part of RNASeq analysis include: 
-FastQc- Quality checking data RNASeq reads 
-Trimmomatic- removing low quality sequences
-Bowtie- mapping reads to a reference genome
+Recall, the steps we'll take for this first part of RNASeq analysis include:<br/>
+FastQc- Quality checking data RNASeq reads<br/>
+Trimmomatic- removing low quality sequences<br/>
+Bowtie- mapping reads to a reference genome<br/>
 HTseq- counting reads throughout the genome for each sample
 
 Notice: 
-1. The two input files for Bowtie and HTSeq are files provided to you. These is the "Input dataset" command (not "Input dataset collection") under "Inputs" in the toolbar. They were renamed under "Label" in the Details window on the right:
+1. The two input files for Bowtie and HTSeq are files provided to you. Both "Input Reference Genome" and "Input Annotation File" were created from the "Input dataset" command (not "Input dataset collection") under "Inputs" in the toolbar. They were renamed under "Label" in the Details window on the right:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.26.46%20PM.png]]
 
@@ -182,13 +186,15 @@ Almost ready to run! Let's save our workflow.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.41.55%20PM.png]]
 
-Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 6 fastq files. Click on the icon that looks like a checkmarked box. Select the 6 files and then click on For all selected ... Build Dataset List. Provide a name and create the list.
+Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 6 fastq files. Click on the icon that looks like a checkmarked box. Select the 6 files and then click on For all selected > Build Dataset List. Provide a name and create the list.
+
+# Update both figures
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.46.33%20PM.png]]
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.57.02%20PM.png]]
 
-A new data file should appear in your history which is now a collection of all ten data files. 
+A new data file should appear in your history which is now a collection of all six data files. 
 
 Return to your Workflow tab and let's begin analysis!
 
@@ -202,7 +208,7 @@ You'll now be able to make sure the correct files are selected and review parame
 - Make sure the input dataset collection file is the collection of 6 files you just created. 
 - Make sure the reference genome has a .fa/.fna extension and the annotation genome has a .gtf extension
 
-Review parameters if you want and then Run Workflow. 
+Review parameters and then Run Workflow. 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.59.31%20PM.png]]
 
 The status of the analysis can be viewed by looking under the history tab. 
