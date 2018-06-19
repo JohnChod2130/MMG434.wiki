@@ -33,7 +33,7 @@ To share a history with other users, click on the options/settings icon under th
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/ShareHistory.png]]
   
-Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw data**) 
+Access the _L. reuteri_ JCM 1112 transcriptomic data [here](https://usegalaxy.org/u/jlc_mmg434/h/edamame-rnaseq-tutorial) 
 
 After clicking the link, click on "Import history" to make a copy of the dataset to your history. 
 
@@ -210,15 +210,25 @@ The status of the analysis can be viewed by looking under the history tab.
 
 # Step 3: Export output from workflow to remove unnecessary sequences. Re-upload data to Galaxy.
 
+**The Galaxy Server may be running slow. [Import](https://usegalaxy.org/u/jlc_mmg434/h/edamame-htseq-output) my output from the workflow to continue with downstream analysis**
 
-Click on the htseq output and download the collection of files
+Output files from the workflow executed in step 2 are saved to a new history. You need to navigate to this new history. 
 
-# Update figure
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/ViewHistories.png]]
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%208.04.12%20PM.png]]
+Then, switch your history.
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/SwitchHistory.png]] 
+
+You'll notice a collection of outputs from your workflow. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/ObserveHTSeqOutput.png]]
+
+You can view outputs from each command but for now, we are most interested in the HTSeq output. Click on the HTSeq output and download the collection of files 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DownloadHTSeqOutput.png]]/
 
 This should be a zipped file. 
-
 
 Before we proceed, we'll need to use terminal.
 
@@ -497,16 +507,11 @@ A new screen will pop up and "Choose local file"
 
 Navigate to the directory containing your .tabular files and select all six. Make sure all six files have been selected and then hit start. 
 
-# Update this figure
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.56.02%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Re-uploadHTSeqData.png]]
 
 You can now close that screen and look at the new history tab. When all files have been uploaded successfully, they will be  green.
 
-# Update this figure
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%209.57.08%20PM.png]]
-
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/ConfirmRe-uploadOfHTSeq.png]]
 
 # Step 4. Prepare workflow for differential gene expression analysis.
 
@@ -533,9 +538,7 @@ Make sure factor 1 is the treatment and factor 2 is the control. The first facto
 
 Under Details for DESeq2 on the right side, you need to fill in the following information (Factor Name, Factor 1 label , and Factor 2 label): 
 
-# Update figure for pH factor 
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2011.08.57%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqSpecifyFactors.png]]
  
 Save the workflow and let's run it. 
 
@@ -554,17 +557,13 @@ Once completed, we can look at the output. You should see two output files.
 
 Click on visualize data (eye icon) on one of the outputs. You should see plots of the data. The first plot is a PCA plot:
 
-# Update figure 
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.48.37%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqPCA.png]]
 
 Samples closer together are more similar in gene expression. We clearly see that that the treatment has resulted in a distinct transcription response.
 
 If you visualize the other output, you'll see a table of genes that include, most importantly, the log fold change and p-value.
 
-# Update Figure
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.49.05%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqGeneOutput.png]]
 
 Negative log fold changes mean down-regulation and positive log fold changes mean up-regulation with respect to the control. 
 
