@@ -31,17 +31,13 @@ Projects in Galaxy are saved in the "History" section on the right side of the G
 
 To share a history with other users, click on the options/settings icon under the History tab and go to Share or Publish. This will provide you with a link to share your dataset with other users.
 
-# Update this figure 
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.00.48%20AM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/ShareHistory.png]]
   
 Access the _L. reuteri_ JCM 1112 transcriptomic data [here](**put link to raw data**) 
 
 After clicking the link, click on "Import history" to make a copy of the dataset to your history. 
 
-# Update this figure
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-13%20at%2011.16.22%20AM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/FilesForHTSeq.png]]
 
 This should now become your default history aka the datafiles that will be used to run a workflow. 
 
@@ -188,11 +184,9 @@ Almost ready to run! Let's save our workflow.
 
 Return to the Workflow tab. Before we start, we need to create a collection of input files. On your history tab on the right, locate the 6 fastq files. Click on the icon that looks like a checkmarked box. Select the 6 files and then click on For all selected > Build Dataset List. Provide a name and create the list.
 
-# Update both figures
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/CreateDatasetList.png]]
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.46.33%20PM.png]]
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.57.02%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/ConfirmCollectionOfFiles.png]]
 
 A new data file should appear in your history which is now a collection of all six data files. 
 
@@ -210,9 +204,7 @@ You'll now be able to make sure the correct files are selected and review parame
 
 Review parameters and then Run Workflow. 
 
-# Update figure so save to new history is Yes. 
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.59.31%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/RunHTSeq.png]]
 
 The status of the analysis can be viewed by looking under the history tab. 
 
