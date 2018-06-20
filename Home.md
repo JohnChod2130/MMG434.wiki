@@ -515,7 +515,7 @@ You can now close that screen and look at the new history tab. When all files ha
 
 # Step 4. Prepare workflow for differential gene expression analysis.
 
-As we did before, we need to make two data set collections- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating a data set collections). 
+As we did before, we need to make two data set lists- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating data set lists). 
 
 Recall the treatment/control files specified before:
 
@@ -528,7 +528,11 @@ Recall the treatment/control files specified before:
 |   3A_S6   |6.2           |C                   |
 |   4A_S18  |6.2           |C                   |
 
-Go back to workflows and create a new workflow. Name it DESeq_on_HTseq_output. 
+Once completed, your history should look as follows: 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeq_datasetlists.png]]
+
+Go back to workflows and create a new workflow for DESeq analysis. 
 
 For this workflow, add **two input dataset collections** (These are renamed for convenience) and DESeq2 from the toolbar. 
 
