@@ -3,9 +3,8 @@ Welcome to the MMG434 wiki!
 **Learning objectives:**
 
 ***
-1) Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting reads > differential expression.
-2) Interpret data through gene analysis- e.g. PCA & Heatmap
-3) Interpret data through gene set enrichment analysis (GSEA)  - REMOVE?
+Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting reads > differential expression.
+
 
 What this tutorial will teach you: Referenced-based bacterial RNASeq
 
@@ -592,19 +591,16 @@ Lastly, we can download the normalized counts file:
 
 Although beyond the scope of this tutorial, this file can be used for downstream analyses that focus on gene sets rather than individual genes (e.g. KEGG pathway analysis or gene set enrichment analysis). 
 
+Gene annotations were obtained from NCBI and placed alongside its locus_tag. 
 
-Open this file with a text editor, copy the table and then paste into excel. 
-
-Scroll to the top and choose the "Code tab" 
+Scroll to the top of this tutorial and click on "<> Code tab" 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.19%20PM.png]]
 
-And now choose the following directory: 
+Choose the following directory: 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.41%20PM.png]]
 
 Download the file. 
 
-Now, you can sort your DESeq2 outfile file by p-value. Match the locus_tag for the lowest p-values with the annotation file to look at the products of some of these genes. 
-
-# Add downstream routes using normalized gene expression table (GSEA, GO, KEGG) 
+If you obtained genes of interest, you can now obtain the annotations for these genes, too. Match the locus_tag for the highest fold-changes with the annotation file to look at the annotations of some of these genes. 
