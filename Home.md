@@ -530,7 +530,7 @@ Recall the treatment/control files specified before:
 
 Go back to workflows and create a new workflow. Name it DESeq_on_HTseq_output. 
 
-For this workflow, add two input dataset collections and DESeq2
+For this workflow, add **two input dataset collections** (These are renamed for convenience) and DESeq2 from the toolbar. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.18.21%20PM.png]]
 
@@ -539,6 +539,10 @@ Make sure factor 1 is the treatment and factor 2 is the control. The first facto
 Under Details for DESeq2 on the right side, you need to fill in the following information (Factor Name, Factor 1 label , and Factor 2 label): 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqSpecifyFactors.png]]
+
+Additionally, output the normalized counts table. 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqDetails.png]]
  
 Save the workflow and let's run it. 
 
@@ -548,28 +552,42 @@ Return to your workflows and run the new workflow you just made.
 
 Make sure Input 1 is the treatment and Input 2 is the control
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%2010.50.46%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/RunDESeq.png]]
 
+Once completed, we can look at the output. You should see three output files.
 
-# Add additional figure showing final output/specific normalized gene expression table. 
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqOutput.png]]
 
-Once completed, we can look at the output. You should see two output files.
+Click on DESeq2 Plots and visualize the data (eye icon). 
 
-Click on visualize data (eye icon) on one of the outputs. You should see plots of the data. The first plot is a PCA plot:
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqViewPlots.png]]
+
+You should see plots of the data. The first plot is a PCA plot:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqPCA.png]]
 
-Samples closer together are more similar in gene expression. We clearly see that that the treatment has resulted in a distinct transcription response.
+Samples closer together are more similar in gene expression. It is apparent that the treatment has resulted in a distinct transcriptional response. Additional plots are provided including hierarchal clustering based on sample distances, dispersion estimate plot (used for estimation of parameters for GLM fitting), p-value frequency plot and, a MA plot that plots log2 fold changes (treatment vs control) vs read counts. Red points indicate genes with an adjusted p value < 0.1. 
 
-If you visualize the other output, you'll see a table of genes that include, most importantly, the log fold change and p-value.
+Now, take a look at the DESeq2 result output: 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqGeneOutput.png]]
 
-Negative log fold changes mean down-regulation and positive log fold changes mean up-regulation with respect to the control. 
+You'll see a table of genes that include, most importantly, the log fold change and p-value.
+
+Negative and positive log fold changes indicate genes in the treatment that are down-regulated and up-regulated, respectively.  
 
 We can download this file if we click on the history item:
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2010.49.34%20PM.png]]
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqDownloadOutput.png]]
+
+You can order the output by log fold change or p-value to focus on genes of interest.  
+
+Lastly, we can download the normalized counts file:
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/DESeqDownloadNormTable.png]]
+
+Although beyond the scope of this tutorial, this file can be used for downstream analyses that focus on gene sets rather than individual genes (e.g. KEGG pathway analysis or gene set enrichment analysis). 
+
 
 Open this file with a text editor, copy the table and then paste into excel. 
 
