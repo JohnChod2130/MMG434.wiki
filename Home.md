@@ -514,6 +514,8 @@ You can now close that screen and look at the new history tab. When all files ha
 
 # Step 4. Prepare workflow for differential gene expression analysis.
 
+Import from my [history](https://usegalaxy.org/u/jlc_mmg434/h/htseqoutputfordeseq-1) if the prior steps did not work. 
+
 As we did before, we need to make two data set lists- one for control and one for treatment (look earlier in the workflow if you need a refresher on creating data set lists). 
 
 Recall the treatment/control files specified before:
