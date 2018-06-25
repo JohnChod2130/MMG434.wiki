@@ -595,12 +595,12 @@ The data files containing the DESeq2 output and normalized counts table only pro
 
 Gene annotations were obtained from NCBI and placed alongside its locus_tag. That file can be accessed [here](https://github.com/JohnChod2130/MMG434/tree/master/L.reuteri_genome_annotation)  
 
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.19%20PM.png]]
-
-Choose the following directory: 
-
-[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.41%20PM.png]]
-
 Download the file. 
 
-If you obtained genes of interest, you can now obtain the annotations for these genes, too. Match the locus_tag for the highest fold-changes with the annotation file to look at the annotations of some of these genes. 
+If you obtained genes of interest (e.g. priority determined by log-fold change/p-value), you can now obtain the annotations for these genes, too. Match the locus_tag for the highest fold-changes with the annotation file to look at the annotations of some of these genes. 
+
+**End of the tutorial**
+
+Suggested readings:
+1. Conesa A, Madrigal P, Tarazona S, Gomez-Cabrero D, Cervera A, McPherson A, Szcześniak MW, Gaffney DJ, Elo LL, Zhang X, Mortazavi A. 2016. A survey of best practices for RNA-seq data analysis. Genome Biol 17:13.
+2. Love MI, Huber W, Anders S. 2014. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol.
