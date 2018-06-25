@@ -489,7 +489,7 @@ Finally, let's run the script
 # Both Mac and Windows users continue from here. 
 
 
-What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. 
+What is this script doing? This script goes through each file and removes 16s, 23s, 5s, and EGB (illumina internal control) sequences. During library prep, mRNA is enriched my removing rRNA sequences but removal of rRNA is not 100% efficient. That is why we are removing these sequences.   
 
 Now, we need to upload these files back to Galaxy. 
 
