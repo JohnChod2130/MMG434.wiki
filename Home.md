@@ -245,7 +245,7 @@ Move the zipped file into the Galaxy directory.
 
 Double click the file and unzip the file.
 
-You should now have a new directory. Move into that directory and you should now have 10 files with the .tabular extension.
+You should now have a new directory. Move into that directory and you should now have 6 files with the .tabular extension.
 
 Right click on one of these files and click on "Get Info". 
 
