@@ -83,7 +83,7 @@ Confirm that the process completed successfully. In your history you should see 
 
 The 6 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
-| File Name (..._L005_R1_001.fastq.gz) | pH Condition | Test(T)/Control(C) |
+| File Name (..._L005_R1_001.fastq.gz) | pH Condition | Treatment(T)/Control(C) |
 |:---------:|:------------:|:------------------:|
 |   2B_S20  |3.0           |T                   |
 |   3B_S9   |3.0           |T                   |
