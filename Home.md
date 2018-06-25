@@ -139,7 +139,7 @@ In addition, the details window provides information on the tool and relevant ci
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-06-18%20at%209.58.27%20AM.png]]
 
-If you ever wanted to create a workflow using command line, most of these tools provide the the command line options within the details window, too. 
+If you ever wanted to create a workflow using command line, most of these tools provide the command line options within the details window, too. 
 
 Let's finish making the workflow. 
 
