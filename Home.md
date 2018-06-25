@@ -79,7 +79,7 @@ Confirm that the process completed successfully. In your history you should see 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/gtfFile.png]]
 
-### End of file prep tutorial. Continue with analysis.  
+### This is how you would prepare the .fa and .gtf files for your organism of interest. Continue with analysis.  
 
 The 6 fastqc files contain 3 independent replicates for _L. reuteri_ JCM 1112 in pH 3.0 and pH 6.2.
 
