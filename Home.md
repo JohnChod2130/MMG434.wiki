@@ -591,9 +591,9 @@ Lastly, we can download the normalized counts file:
 
 Although beyond the scope of this tutorial, this file can be used for downstream analyses that focus on gene sets rather than individual genes (e.g. KEGG pathway analysis or gene set enrichment analysis). 
 
-Gene annotations were obtained from NCBI and placed alongside its locus_tag. 
+The data files containing the DESeq2 output and normalized counts table only provide the locus_tag, not the gene annotations.  
 
-Scroll to the top of this tutorial and click on "<> Code tab" 
+Gene annotations were obtained from NCBI and placed alongside its locus_tag. That file can be accessed [here](https://github.com/JohnChod2130/MMG434/tree/master/L.reuteri_genome_annotation)  
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-27%20at%2011.05.19%20PM.png]]
 
