@@ -318,7 +318,7 @@ Now, copy and paste the following command:
 chmod 755 Galaxy_script.sh 
 ```
 
-Put simply, this command provides you permission to run the .sh script you just made with the text editor. 
+This command provides you permission to run the .sh script you just made with the text editor. 
 
 Finally, let's run the script
 
