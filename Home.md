@@ -229,7 +229,7 @@ This should be a zipped file.
 
 Before we proceed, we'll need to use terminal.
 
-# If you are a Mac User, follow from here: If you a are a Windows user, scroll down to find the Windows-specific section.
+# If you are a Mac User, follow from here: If you are a Windows user, scroll down to find the Windows-specific section.
 
 Mac users have a terminal app. This is located within Finder: Applications > Utilities > Terminal.app
 
