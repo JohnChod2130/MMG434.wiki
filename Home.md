@@ -195,7 +195,7 @@ Click on your workflow icon and click Run
 
 You'll now be able to make sure the correct files are selected and review parameters before running the analysis. 
 
-- I suggest writing the output to a new history. This keeps each step organized and, allows you to share raw data with others without the additional output files from your analysis.   
+- I suggest writing the output to a new history. This keeps each step organized and allows you to share raw data with others without the additional output files from your analysis.   
 - Make sure the input dataset collection file is the collection of 6 files you just created. 
 - Make sure the reference genome has a .fa/.fna extension and the annotation genome has a .gtf extension
 
