@@ -143,7 +143,7 @@ If you ever wanted to create a workflow using command line, most of these tools 
 
 Let's finish making the workflow. 
 
-Use the tools search bar to find the remaining tools and recapitulate the workflow as shown below. Make sure you also select the appropriate output files.
+Use the tools search bar to find the remaining tools and recapitulate the workflow as shown below. **Make sure you also select the appropriate output files**.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.05.47%20PM.png]]
 
