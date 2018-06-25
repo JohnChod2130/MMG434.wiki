@@ -119,7 +119,7 @@ On the left, you'll see a tool tab consisting of various commands and packages w
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%209.55.19%20PM.png]]
 
-Cool, let's place FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow.
+Let's place FastQC into the workflow. Use the search bar in the Tools tab to locate FastQC and add it to the workflow.
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.05.33%20PM.png]]
 
