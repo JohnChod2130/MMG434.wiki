@@ -1,4 +1,4 @@
-Welcome to the MMG434 wiki!
+Welcome to the EDAMAME RNASeq wiki!
 
 **Learning objectives:**
 
@@ -7,8 +7,6 @@ Analyze a RNASeq dataset- from raw data > quality filtering > mapping > counting
 
 
 What this tutorial will teach you: Referenced-based bacterial RNASeq
-
-What this tutorial will not teach you: Referenced-based eukaryotic RNASeq, De-novo transcriptome assembly
 
 **The dataset:**
 ***
