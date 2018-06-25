@@ -43,7 +43,7 @@ You should see the following files in this history:
 2) .gtf file - gene annotation file.
 3) 6 fastqc files
 
-**You do not need to perform the following steps for obtaining the .fa and .gtf files. These files have been provided for you. Regardless, I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism.** 
+## You do not need to perform the following steps for obtaining the .fa and .gtf files. These files have been provided for you. Regardless, I'll briefly show you how to obtain and prepare the .fa and .gtf files so that this process is applicable to any organism. 
 
 Go to the NCBI database and search the "Assembly" database for your organism of interest.
 
