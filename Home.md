@@ -1,4 +1,4 @@
-Welcome to the EDAMAME RNASeq wiki!
+Welcome to the RNASeq wiki!
 
 **Learning objectives:**
 
