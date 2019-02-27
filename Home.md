@@ -389,7 +389,12 @@ Press the up arrow to reveal the previous command. Now, change all the backward 
 ```
 cd C:/Users/JohnChod2130/Downloads/Galaxy
 ```
-This should work. 
+This should work. If this still does not work, it may be because you have a space in one of your directories.
+
+Place quotations around the entire path to solve this issue. 
+```
+cd "C:/Users/JohnChod2130/Downloads/Galaxy"
+```
 
 To make sure you are in the correct directory. Type 
 
