@@ -158,17 +158,23 @@ Notice:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.26.46%20PM.png]]
 
-2. Your default Bowtie2 may not have the option for "mapping_stats" output. If that's the case, click on the Bowtie2 program and select the latest version under Details. 
+2. Click on the Trimmomatic box to edit parameters
+
+Scroll down the Details menu and under Trimmomatic Operation, change "Average quality required" to 30 
+
+[[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202019-02-27%20at%209.34.11%20AM.png]]
+
+3. Your default Bowtie2 may not have the option for "mapping_stats" output. If that's the case, click on the Bowtie2 program and select the latest version under Details. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-25%20at%2010.31.46%20PM.png]]
 
 In addition, change the following parameters under the details section for Bowtie2
 
-1. make sure the select Single-end for library type under details for Bowtie2. 
+3A. make sure the select Single-end for library type under details for Bowtie2. 
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.03%20PM.png]]
 
-2. Select "Use a genome from the history and build index" so that you can input your own reference genome:
+3B. Select "Use a genome from the history and build index" so that you can input your own reference genome:
 
 [[https://github.com/JohnChod2130/MMG434/blob/master/Images/Screen%20Shot%202018-02-26%20at%205.17.17%20PM.png]]
 
